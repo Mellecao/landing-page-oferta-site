@@ -6,3 +6,4 @@ dist/
 .vercel/
 *.log
 next-env.d.ts
+/RenderizAI-BKP
